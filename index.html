@@ -1,38 +1,38 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Engajamento · Acamp's 2027.1</title>
-<style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  :root {
-    --verde: #d26026; --verde-claro: #d7bd5b; --verde-medio: #ef773b; --borda-verde: #f27536;
-    --cinza-fundo: #F4F3EF; --cinza-borda: #E0DED6; --cinza-texto: #6B6B67;
-    --branco: #FFFFFF; --preto: #1A1A18;
-    --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  }
-  body { font-family: var(--font); background: var(--cinza-fundo); color: var(--preto); min-height: 100vh; }
+< html  lang = "pt-BR" >
+< cabeçalho >
+< meta  charset = "UTF-8" >
+< meta  name = "viewport"  content = "width=device-width, initial-scale=1.0" >
+< title > Engajamento · Acamp's 2027.1 </ title >
+< estilo >
+  *, *::antes, *::depois { box-sizing: border-box; margin: 0; padding: 0; }before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {root {
+    --verde: #d26026; --verde-claro: #d7bd5b; --verde-médio: #ef773b; --borda-verde: #f27536;--verde: #d26026; --verde-claro: #d7bd5b; --verde-medio: #ef773b; --borda-verde: #f27536;
+    --cinza-fundo: #F4F3EF; --cinza-borda: #E0DED6; --cinza-texto: #6B6B67;--cinza-fundo: #F4F3EF; --cinza-borda: #E0DED6; --cinza-texto: #6B6B67;
+    --branco: #FFFFFF; --preto: #1A1A18;--branco: #FFFFFF; --preto: #1A1A18;
+    --font: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;--font: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }}
+  corpo {família de fontes: var(--font); fundo: var(--cinza-fundo); cor: var(--preto); altura mínima: 100vh; }body { font-family: var(--font); background: var(--cinza-fundo); color: var(--preto); min-height: 100vh; }
 
-  .topo { background: var(--verde); color: white; text-align: center; padding: 28px 20px 24px; }
-  .topo-evento { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; opacity: .7; margin-bottom: 6px; }
-  .topo-titulo { font-size: 26px; font-weight: 700; letter-spacing: -.02em; margin-bottom: 4px; }
-  .topo-sub { font-size: 13px; opacity: .75; }
+  .topo { background: var(--verde); color: white; text-align: center; padding: 28px 20px 24px; }topo { background: var(--verde); color: white; text-align: center; padding: 28px 20px 24px; }
+  .topo-evento { tamanho da fonte: 11px; espaçamento entre letras: 0,12em; transformação do texto: maiúsculas; opacidade: 0,7; margem inferior: 6px; }topo-evento { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; opacity: .7; margin-bottom: 6px; }
+  .topo-titulo { tamanho da fonte: 26px; peso da fonte: 700; espaçamento entre letras: -.02em; margem inferior: 4px; }topo-titulo { font-size: 26px; font-weight: 700; letter-spacing: -.02em; margin-bottom: 4px; }
+  .topo-sub { tamanho da fonte: 13px; opacidade: 0,75; }topo-sub { font-size: 13px; opacity: .75; }
 
-  .contador { display: flex; justify-content: center; background: var(--branco); border-bottom: 0.5px solid var(--cinza-borda); }
-  .contador-item { flex: 1; max-width: 140px; text-align: center; padding: 14px 8px; border-right: 0.5px solid var(--cinza-borda); }
-  .contador-item:last-child { border-right: none; }
-  .contador-num { font-size: 24px; font-weight: 700; color: var(--verde); line-height: 1; }
-  .contador-label { font-size: 10px; color: var(--cinza-texto); text-transform: uppercase; letter-spacing: .06em; margin-top: 2px; }
+  .contador { display: flex; justificar-conteúdo: centro; fundo: var(--branco); borda inferior: var sólido de 0,5px (--cinza-borda); }contador { display: flex; justify-content: center; background: var(--branco); border-bottom: 0.5px solid var(--cinza-borda); }
+  .contador-item { flex: 1; max-width: 140px; text-align: center; padding: 14px 8px; border-right: 0.5px solid var(--cinza-borda); }contador-item { flex: 1; max-width: 140px; text-align: center; padding: 14px 8px; border-right: 0.5px solid var(--cinza-borda); }
+  .contador-item:last-child { border-right: none; }contador-item:last-child { border-right: none; }
+  .contador-num { tamanho da fonte: 24px; peso da fonte: 700; cor: var(--verde); altura da linha: 1; }contador-num { font-size: 24px; font-weight: 700; color: var(--verde); line-height: 1; }
+  .contador-label { font-size: 10px; color: var(--cinza-texto); text-transform: uppercase; letter-spacing: .06em; margin-top: 2px; }contador-label { font-size: 10px; color: var(--cinza-texto); text-transform: uppercase; letter-spacing: .06em; margin-top: 2px; }
 
-  .busca-wrap { max-width: 420px; margin: 20px auto 0; padding: 0 16px; position: relative; }
-  .busca-wrap svg { position: absolute; left: 26px; top: 50%; transform: translateY(-50%); color: var(--cinza-texto); pointer-events: none; }
-  .busca-wrap input { width: 100%; padding: 10px 14px 10px 36px; border: 0.5px solid var(--cinza-borda); border-radius: 99px; font-size: 14px; font-family: var(--font); background: var(--branco); color: var(--preto); outline: none; }
-  .busca-wrap input:focus { border-color: var(--verde-medio); box-shadow: 0 0 0 3px rgba(99,153,34,.1); }
+  .busca-wrap { max-width: 420px; margin: 20px auto 0; padding: 0 16px; position: relative; }busca-wrap { max-width: 420px; margin: 20px auto 0; padding: 0 16px; position: relative; }
+  .busca-wrap svg { position: absolute; left: 26px; top: 50%; transform: translateY(-50%); color: var(--cinza-texto); pointer-events: none; }busca-wrap svg { position: absolute; left: 26px; top: 50%; transform: translateY(-50%); color: var(--cinza-texto); pointer-events: none; }
+  .busca-wrap input { width: 100%; padding: 10px 14px 10px 36px; border: 0.5px solid var(--cinza-borda); border-radius: 99px; font-size: 14px; font-family: var(--font); background: var(--branco); color: var(--preto); outline: none; }busca-wrap input { width: 100%; padding: 10px 14px 10px 36px; border: 0.5px solid var(--cinza-borda); border-radius: 99px; font-size: 14px; font-family: var(--font); background: var(--branco); color: var(--preto); outline: none; }
+  .busca-wrap input:focus { border-color: var(--verde-medio); sombra da caixa: 0 0 0 3px rgba(99,153,34,.1); }busca-wrap input:focus { border-color: var(--verde-medio); box-shadow: 0 0 0 3px rgba(99,153,34,.1); }
 
-  .secao-titulo { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--cinza-texto); padding: 20px 14px 8px; max-width: 1200px; margin: 0 auto; }
+  .secao-titulo { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--cinza-texto); padding: 20px 14px 8px; max-width: 1200px; margin: 0 auto; }secao-titulo { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--cinza-texto); padding: 20px 14px 8px; max-width: 1200px; margin: 0 auto; }
 
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; padding: 0 14px 16px; max-width: 1200px; margin: 0 auto; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; padding: 0 14px 16px; max-width: 1200px; margin: 0 auto; }grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 12px; padding: 0 14px 16px; max-width: 1200px; margin: 0 auto; }
 
   .card { background: var(--branco); border: 0.5px solid var(--cinza-borda); border-radius: 14px; overflow: hidden; }
   .card-header { padding: 12px 14px 10px; border-bottom: 0.5px solid var(--cinza-borda); background: var(--verde-claro); }
@@ -97,10 +97,12 @@ const GRUPOS = [
         {nome:"Maria Eduarda Silva Rocha ",wpp:"84 9 8819 3664"},
         {nome:"Maria Thereza Cocentino Macedo",wpp:"84 9 9123 5668"},
        {nome:"Giovanna Ataide De Medeiros",wpp:"84 9 8788 5676"},
+       {nome:"Maria Eduarda santos da Silva",wpp:"84 9 9692 4238"},
       ]},
     { nome:"Aconselhamento", coord:{nome:"Adriano Lyrio",wpp:"84 9 9827 5232"}, cor:["#FBEAF0","#72243E"],
       membros:[
         {nome:"Élida Maria Varela do Nascimento",wpp:"84 9 9456 7290"},
+       {nome:"Hosmilda cvida",wpp:"84 9 9205 7534"},
       ]},
     { nome:"Alimentação", coord:{nome:"Fábio",wpp:"84 9 8835 2291"}, cor:["#FAEEDA","#633806"],
       membros:[
@@ -109,6 +111,8 @@ const GRUPOS = [
     { nome:"Alojamento feminino", coord:{nome:"Andressa cvida",wpp:"84 9 8761 6404"}, cor:["#E1F5EE","#085041"],
       membros:[
         {nome:"Beatriz cvida (núcleo)",wpp:"98 9 8128 7630"},
+       {nome:"Victória (núcleo)",wpp:"84 9 9104 1102"},
+       {nome:"Karen (núcleo)",wpp:"84 9 9139 3501"},
         {nome:"Maria de Amorim Rosa",wpp:"84 9 9918 9638"},
         {nome:"Laryssa Grazielly Calisto da Silva Alves",wpp:"84 9 8867 7049"},
        {nome:"Alessandra Maria Alves Ramos",wpp:"84 9 9609 1330"},
@@ -131,6 +135,7 @@ const GRUPOS = [
        {nome:"Josué Lino de Andrade Cruz",wpp:"84 9 9690 1909"},
        {nome:"João victor de lima Félix",wpp:"84 9 9852 4375"},
        {nome:"João Gabriel Da Silva Severiano",wpp:"84 9 8719 7214"},
+       {nome:"Melk cvida",wpp:""},
       ]},
     { nome:"Ambulatório", coord:{nome:"Mycarla",wpp:"84 9 8726 2111"}, cor:["#F1EFE8","#444441"],
       membros:[
@@ -148,9 +153,7 @@ const GRUPOS = [
         {nome:"Anna Beatriz Monteiro Duarte",wpp:"84 9 8671 4046"},
        {nome:"Mariana Gomes de Souza",wpp:"84 9 9827 4997"},
         {nome:"Gianna Maria Pinheiro da Silva",wpp:"84 9 8789 5510"},
-        {nome:"Maria Eduarda santos da Silva",wpp:"84 9 9692 4238"},
       ]},
-   
     { nome:"Artes", coord:{nome:"Ana Beatriz",wpp:"84 9 8705 0205"}, cor:["#FBEAF0","#72243E"],
       membros:[
        {nome:"Diogo",wpp:"84 9 9868 0041"},
@@ -170,6 +173,7 @@ const GRUPOS = [
        {nome:"Maria rita livia palhano",wpp:"84 9 9192 3105"},
         {nome:"Richelli Souza Teixeira",wpp:"84 9 9654 3803"},
        {nome:"Thiago da Silva Coelho",wpp:"84 9 9697 4306"},
+       {nome:"Nailma cvida",wpp:"84 9 9644 8674"},
       ]},
     { nome:"Cenáculo", coord:{nome:"Rosilaine Rose",wpp:"84 9 9211 7563"}, cor:["#E1F5EE","#085041"],
       membros:[
@@ -178,6 +182,9 @@ const GRUPOS = [
        {nome:"Walyson Carlos Campelo da Silva",wpp:"84 9 8631 2360"},
        {nome:"Maria Eloísa de Pontes Silva Medeiros",wpp:"84 9 9705 0740"},
        {nome:"Francisco Menino dos Santos Neto",wpp:"84 9 8171 1737"},
+       {nome:"Gabriel cvida",wpp:"84 9 8818 2625"},
+       {nome:"Lissandra Moreira",wpp:"85 9 9694 7132"},
+      {nome:"Daiane Kezia",wpp:"84 9 9407 9267"},
       ]},
     { nome:"Comunicação", coord:{nome:"João Emanuel JM",wpp:"88 9 9873 3841"}, cor:["#F1EFE8","#444441"],
       membros:[
@@ -190,6 +197,7 @@ const GRUPOS = [
       ]},
     { nome:"Cozinha", coord:{nome:"Jailde",wpp:"84 9 9992 0541"}, cor:["#F1EFE8","#444441"],
       membros:[
+       {nome:"Itamara cvida",wpp:"85 9 9221 7884"},
         {nome:"Ana Clara Da Silva Souza",wpp:"84 9 2154 5315"},
        {nome:"Maria Eduarda Santos Silva",wpp:"84 9 9648 6762"},
        {nome:"Duan Brito Cruz",wpp:"84 9 9623 9570"},
@@ -203,9 +211,11 @@ const GRUPOS = [
       membros:[
         {nome:"Caroline Moura Ribeiro",wpp:"84 9 9187 5686"},
        {nome:"Ana Júlia Barros de Sousa",wpp:"84 9 8765 6653"},
+       {nome:"Rita Duarte cvida",wpp:"84 9 8800 2240"},
       ]},
     { nome:"Decoração", coord:{nome:"Bianca Rio",wpp:"84 9 9696 0864"}, cor:["#E6F1FB","#0C447C"],
       membros:[
+       {nome:"Karen (núcleo)",wpp:"84 9 9139 3501"},
         {nome:"Ana Tereza da Cunha Martins",wpp:"84 9 9938 9016"},
        {nome:"emanuella mariana fernandes de medeiros",wpp:"84 9 9214 7187"},
        {nome:"Maria Luiza Peixoto Gonzalez",wpp:"84 9 8122 1492"},
@@ -219,6 +229,7 @@ const GRUPOS = [
       membros:[
         {nome:"Maria Jullya Felix da Silva",wpp:"84 9 9437 5000"},
        {nome:"Julia Evelle Caridade de Medeiros",wpp:"84 9 9480 6230"},
+       {nome:"Erik cvida",wpp:"84 9 9462 0705"},
       ]},
     { nome:"Estrutura", coord:{nome:"Pedro Gabriel",wpp:"84 9 8750 2616"}, cor:["#F1EFE8","#444441"], membros:[
     {nome:"Leonardo de Souza Maciel",wpp:"84 9 9707 9762"},
@@ -232,6 +243,12 @@ const GRUPOS = [
      {nome:"Willamis de Sena Lucas",wpp:"84 9 9147 6669"},
      {nome:"Phelyppe Álex Vicente da Silva",wpp:"84 9 9410 0804"},
     ]},
+   { nome:"Financeiro", coord:{nome:"Iris",wpp:"84 9 8752 1683"}, cor:["#E1F5EE","#085041"],
+      membros:[
+        {nome:"Carol Reges",wpp:"84 9 8606 2325"},
+       {nome:"Tiago Brasilino",wpp:"84 9 9969 8224"},
+       {nome:"Ana Caroline cvida",wpp:"84 9 9463 3757"},
+      ]},
     { nome:"Inscrições/check-in", coord:{nome:"Clara Gabriela",wpp:"84 9 9126 8372"}, cor:["#E1F5EE","#085041"],
       membros:[
         {nome:"Ana Clara (núcleo)",wpp:"84 9 8897 1740"},
@@ -241,6 +258,7 @@ const GRUPOS = [
       ]},
     { nome:"Intercessão", coord:{nome:"Luiz Gabriel",wpp:"84 9 9469 0110"}, cor:["#F1EFE8","#444441"],
       membros:[
+        {nome:"Hosmilda cvida",wpp:"84 9 9205 7534"},
         {nome:"Maria Júlia Santana de Oliveira",wpp:"84 9 9192 4272"},
        {nome:"Niltomar Santos",wpp:"84 9 9401 6280"},
        {nome:"Júlia Gabrielle Souto Sousa",wpp:"84 9 9215 4118"},
@@ -253,6 +271,7 @@ const GRUPOS = [
        {nome:"Willamy Guilherme Seabra Cosme da silva",wpp:"84 9 9146 5586"},
        {nome:"Vitoria Evelyn Barros de Queiroz",wpp:"84 9 8152 7665"},
        {nome:"Alysson Rafael Ferreira Rocha",wpp:"84 9 9421 5886"},
+       {nome:"Martinha cvida",wpp:"98 9 8875 9815"},
       ]},
     { nome:"Lanchonete", coord:{nome:"Maria Alice",wpp:"84 9 8607 2979"}, cor:["#FAEEDA","#633806"],
       membros:[
@@ -266,9 +285,11 @@ const GRUPOS = [
        {nome:"Layane Gomes do Nascimento",wpp:"84	9 8111 4705"},
        {nome:"Layla Beatriz Farias de Oliveira",wpp:"84 9 9195 2208"},
        {nome:"Leo Emanuel Silva Da Costa",wpp:"84 9 8163 5459"},
+       {nome:"Wellington cvida",wpp:"84 9 8643 4632"},
       ]},
     { nome:"Lazer", coord:{nome:"Lucas cvida",wpp:"84 9 9614 1575"}, cor:["#FBEAF0","#72243E"],
       membros:[
+       {nome:"Regina cvida",wpp:"84 9 8768 8099"},
         {nome:"Emanuell Pereira do Rio Morais",wpp:"84 9 9647 2808"},
        {nome:"Ana Livia Pimenta Evangelista",wpp:"84 9 9916 3568"},
        {nome:"Claudivan da Silva Claudino Junior",wpp:"84 9 9910 8930"},
@@ -324,13 +345,20 @@ const GRUPOS = [
      {nome:"Viviane do Nascimento terto",wpp:"84 9 9187 0970"},
      {nome:"Milena Mariana Moura Gomes",wpp:"84 9 9119 8555"},
       {nome:"Ana Sofia De Oliveira Souza",wpp:"84 9 8743 0617"},
+     {nome:"Brenda cvida",wpp:"84 9 9800 4952"},
+     {nome:"Julia cvida",wpp:"11 9 4378 8277"},
     ]},
     { nome:"Música (sves)", coord:{nome:"Ana Maria",wpp:"84 9 9811 1768"}, cor:["#EEEDFE","#3C3489"], membros:[
+     {nome:"Keilla cvida",wpp:"85 9 9871 2538"},
+     {nome:"Ana Taiane cvida",wpp:"84 9 9121 9779"},
+     {nome:"Thalita cvida",wpp:"84 9 9161 8866"},
+     {nome:"Sara Vasconcelos cvida",wpp:"85 9 9737 1026"},
+     {nome:"Sara Furlan cvida",wpp:"84 9 8777 8778"},
     ]},
     { nome:"Música (espaços)", coord:{nome:"Cleison",wpp:"84 9 9141 7860"}, cor:["#E1F5EE","#085041"], membros:[
              {nome:"Leandro Souza",wpp:"84 9 9481 4703"},
              {nome:"Jackson da Silva Barbosa",wpp:"84 9 9704 7469"},
-     {nome:"Maria Cecilia Canuto Pinheiro",wpp:"84 9 9146 3144"},
+             {nome:"Maria Cecilia Canuto Pinheiro",wpp:"84 9 9146 3144"},
     ]},
     { nome:"Noites", coord:{nome:"Beatriz Helena",wpp:"84 9 9400 4271"}, cor:["#FAECE7","#712B13"], membros:[
         {nome:"Júllia Lourenço Cavalcante de Araújo",wpp:"84 9 8812 8886"},
@@ -360,6 +388,7 @@ const GRUPOS = [
      {nome:"silas benjamim de oliveira Fernandes",wpp:"84 9 9151 7669"},
      {nome:"Josevanderson silva de morais",wpp:"84 9 9214 1364"},
      {nome:"Mateus Vinicius da Silva",wpp:"84 9 8875 1578"},
+      {nome:"José cvida",wpp:""},
     ]},
        { nome:"Pesquisa", coord:{nome:"Luisa Lyrio",wpp:"84 9 9702 8864"}, cor:["#F1EFE8","#444441"],
       membros:[
@@ -370,10 +399,19 @@ const GRUPOS = [
       ]},
     { nome:"Programação", coord:{nome:"Raquel",wpp:"84 9 9996 6466"}, cor:["#F1EFE8","#444441"],
       membros:[
+       {nome:"Gabi cvida",wpp:""},
+       {nome:"Clarice cvida",wpp:"85 9 9265 1580"},
+      ]},
+   { nome:"Relação Pessoal", coord:{nome:"Samyra cvida",wpp:"84 9 9426 7060"}, cor:["#F1EFE8","#444441"],
+      membros:[
+       {nome:"Anderson Medina cvida",wpp:"84 9 9703 9871"},
+       {nome:"Raíssa cvida",wpp:"84 9 9201 1569"},
+       {nome:"Manuelly cvida",wpp:"84 9 8851 8444"},
       ]},
     { nome:"Sala vip", coord:{nome:"Line",wpp:"84 9 9999 7703"}, cor:["#FAEEDA","#633806"],
       membros:[
        {nome:"Ana Clara Santos",wpp:"84 9 8659 0769"},
+       {nome:"Eneumaria cvida",wpp:"85 9 9979 5706"},
       ]},
     { nome:"Transporte", coord:{nome:"Marlon",wpp:"84 9 8634 3825"}, cor:["#F1EFE8","#444441"], membros:[
      {nome:"Pedro Rocha",wpp:"84 9 8898 8415"},
